@@ -72,3 +72,8 @@ bluetoothctl
 # CHROME
 
 # Set size whole: --force-device-scale-factor=0.5 in /etc/chromium.d/custom-flags 
+
+#######################
+# BASH CMDS
+
+# Live world clock: watch -n 1 -t 'for tz in America/Los_Angeles Europe/London Asia/Taipei; do printf "%-14s " ${tz##*/}; TZ=$tz date "+%a %d %b %Y  %H:%M:%S"; done'
