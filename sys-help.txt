@@ -77,3 +77,13 @@ bluetoothctl
 # BASH CMDS
 
 # Live world clock: watch -n 1 -t 'for tz in America/Los_Angeles Europe/London Asia/Taipei; do printf "%-14s " ${tz##*/}; TZ=$tz date "+%a %d %b %Y  %H:%M:%S"; done'
+
+#######################
+# NVIM BUFFERS
+
+# Open file to buffer: :e filepath
+# List open buffers: :ls
+# Switching: :b 3 or :b filename
+# Scroll: :bn or :bp
+# Switch curr-prev: Ctrl ^
+# Close current: :bd
